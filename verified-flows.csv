@@ -1,0 +1,4 @@
+scenario,observed_sequence_or_quantity,observation
+order_fulfillment,PENDING -> PAID -> SHIPPED -> COMPLETED,observed
+paid_order_cancelled,PENDING -> PAID -> CANCELLED,observed
+stock_receipt,10,success
